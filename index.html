@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Forensics Dashboard - Professional Evidence Verification</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <svg class="heroicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="1"></circle>
+                <path d="M12 1v6m0 6v6"></path>
+                <path d="M4.22 4.22l4.24 4.24m5.08 5.08l4.24 4.24"></path>
+                <path d="M1 12h6m6 0h6"></path>
+                <path d="M4.22 19.78l4.24-4.24m5.08-5.08l4.24-4.24"></path>
+            </svg>
+            <span>AI FORENSICS</span>
+        </div>
+        <div class="navbar-tabs">
+            <button class="tab-btn active" data-tab="dashboard">
+                <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="2" x2="12" y2="22"></line>
+                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                </svg>
+                Dashboard
+            </button>
+            <button class="tab-btn" data-tab="insurance">
+                <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                Insurance
+            </button>
+            <button class="tab-btn" data-tab="legal">
+                <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+                Legal
+            </button>
+            <button class="tab-btn" data-tab="history">
+                <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="9" y1="9" x2="15" y2="9"></line>
+                    <line x1="9" y1="15" x2="15" y2="15"></line>
+                </svg>
+                History
+            </button>
+        </div>
+        <div class="navbar-right">
+            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="1"></circle>
+                <path d="M12 1v6m0 6v6"></path>
+                <path d="M4.22 4.22l4.24 4.24m5.08 5.08l4.24 4.24"></path>
+                <path d="M1 12h6m6 0h6"></path>
+                <path d="M4.22 19.78l4.24-4.24m5.08-5.08l4.24-4.24"></path>
+            </svg>
+            <span>Settings</span>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTAINER -->
+    <div class="main-container">
+        <!-- DASHBOARD TAB -->
+        <div class="tab-content active" id="dashboard-tab">
+            <div class="dashboard-grid">
+                <!-- LEFT PANEL -->
+                <aside class="left-panel">
+                    <!-- Chain of Custody -->
+                    <div class="forensic-card">
+                        <div class="card-header">
+                            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                            </svg>
+                            <h3>CHAIN OF CUSTODY</h3>
+                        </div>
+                        <div class="card-content">
+                            <p><strong>👤 User:</strong> Team1</p>
+                            <p><strong>📅 Time:</strong> 8:56 PM Mar 6</p>
+                            <p><strong>🔗 Transfers:</strong> 3</p>
+                        </div>
+                    </div>
+
+                    <!-- Hash Verification -->
+                    <div class="forensic-card">
+                        <div class="card-header">
+                            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="1"></circle>
+                                <path d="M19.07 4.93a10 10 0 0 0-14.14 0M4.93 4.93a10 10 0 0 0 14.14 14.14M4.93 19.07a10 10 0 0 0 14.14-14.14"></path>
+                            </svg>
+                            <h3>HASH VERIFICATION</h3>
+                        </div>
+                        <div class="card-content hash-content">
+                            <p><strong>Original:</strong> <code>a1b2c3d4e5f6...</code></p>
+                            <p><strong>Analysis:</strong> <code>a1b2c3d4e5f6...</code> <span class="checkmark">✅</span></p>
+                            <p><strong>Report:</strong> <code>x9y8z7w6v5...</code></p>
+                        </div>
+                    </div>
+
+                    <!-- Metrics -->
+                    <div class="forensic-card">
+                        <div class="card-header">
+                            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="2" x2="12" y2="22"></line>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                            <h3>ANALYSIS METRICS</h3>
+                        </div>
+                        <div class="card-content metrics-content">
+                            <div class="metric">
+                                <span class="metric-label">Files</span>
+                                <span class="metric-value">3</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Deepfakes</span>
+                                <span class="metric-value alert">2</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Confidence</span>
+                                <span class="metric-value success">87%</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- CENTER ZONE -->
+                <section class="center-zone">
+                    <div class="upload-container" id="uploadContainer">
+                        <h2 class="upload-title">
+                            <svg class="heroicon-medium" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                            DROP EVIDENCE HERE
+                        </h2>
+
+                        <div class="file-types-grid">
+                            <div class="file-type">
+                                <svg class="heroicon-medium" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                                    <circle cx="12" cy="13" r="4"></circle>
+                                </svg>
+                                <span>Photos</span>
+                            </div>
+                            <div class="file-type">
+                                <svg class="heroicon-medium" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                                    <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                                </svg>
+                                <span>Videos</span>
+                            </div>
+                            <div class="file-type">
+                                <svg class="heroicon-medium" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                    <path d="M15.54 5.54a9 9 0 0 1 0 12.92M19.07 4.93a15 15 0 0 1 0 14.14"></path>
+                                </svg>
+                                <span>Audio</span>
+                            </div>
+                            <div class="file-type">
+                                <svg class="heroicon-medium" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                </svg>
+                                <span>Documents</span>
+                            </div>
+                        </div>
+
+                        <div class="upload-box" id="uploadBox">
+                            <input type="file" id="fileInput" multiple hidden>
+                        </div>
+
+                        <div class="file-list" id="fileList"></div>
+
+                        <button class="analyze-btn" id="analyzeBtn">
+                            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                            ANALYZE EVIDENCE
+                        </button>
+                    </div>
+
+                    <!-- Progress Tracker -->
+                    <div class="progress-tracker" id="progressTracker" style="display: none;">
+                        <div class="tracker-step active">
+                            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                            <span>UPLOAD</span>
+                            <span class="percent">25%</span>
+                        </div>
+                        <div class="tracker-step">
+                            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                            <span>SCAN</span>
+                            <span class="percent">50%</span>
+                        </div>
+                        <div class="tracker-step">
+                            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                                <rect x="9" y="9" width="6" height="6"></rect>
+                                <line x1="9" y1="1" x2="9" y2="4"></line>
+                                <line x1="15" y1="1" x2="15" y2="4"></line>
+                                <line x1="9" y1="20" x2="9" y2="23"></line>
+                                <line x1="15" y1="20" x2="15" y2="23"></line>
+                                <line x1="20" y1="9" x2="23" y2="9"></line>
+                                <line x1="20" y1="14" x2="23" y2="14"></line>
+                                <line x1="1" y1="9" x2="4" y2="9"></line>
+                                <line x1="1" y1="14" x2="4" y2="14"></line>
+                            </svg>
+                            <span>AI</span>
+                            <span class="percent">75%</span>
+                        </div>
+                        <div class="tracker-step">
+                            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>READY</span>
+                            <span class="percent">100%</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- RIGHT PANEL -->
+                <aside class="right-panel">
+                    <div class="results-container" id="resultsContainer" style="display: none;">
+                        <div id="evidenceCards"></div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+
+        <!-- INSURANCE TAB -->
+        <div class="tab-content" id="insurance-tab">
+            <div class="tab-placeholder">
+                <svg class="heroicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <h2>Insurance Claims Analysis</h2>
+                <p>Accident photos, medical certificates, and claim verification</p>
+            </div>
+        </div>
+
+        <!-- LEGAL TAB -->
+        <div class="tab-content" id="legal-tab">
+            <div class="tab-placeholder">
+                <svg class="heroicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+                <h2>Legal Evidence Verification</h2>
+                <p>Witness audio, contracts, and court-ready documentation</p>
+            </div>
+        </div>
+
+        <!-- HISTORY TAB -->
+        <div class="tab-content" id="history-tab">
+            <div class="history-container">
+                <h2>Case History</h2>
+                <div class="history-list" id="historyList"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOTTOM ACTION BAR -->
+    <footer class="action-bar">
+        <button class="action-btn" id="reportBtn">
+            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            FORENSIC REPORT
+        </button>
+        <button class="action-btn" id="newAnalysisBtn">
+            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="23 4 23 10 17 10"></polyline>
+                <path d="M20.49 15a9 9 0 1 1-2-8.12"></path>
+            </svg>
+            NEW ANALYSIS
+        </button>
+        <button class="action-btn" id="historyActionBtn">
+            <svg class="heroicon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="9" y1="9" x2="15" y2="9"></line>
+                <line x1="9" y1="15" x2="15" y2="15"></line>
+            </svg>
+            HISTORY
+        </button>
+    </footer>
+
+    <!-- CANVAS FOR HEATMAPS -->
+    <canvas id="heatmapCanvas" style="display: none;"></canvas>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
